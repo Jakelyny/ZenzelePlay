@@ -49,6 +49,7 @@ Três botões principais:
 
 <br/>
 
+# Caso queira manipular diretamente pelos diretórios
  
 Este projeto requer o Python 3.10.11, para isso basta usar: 
 ```
