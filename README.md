@@ -50,7 +50,8 @@ Três botões principais:
 <br/>
 
 # Caso queira manipular diretamente pelos diretórios
- 
+ <br/>
+ <br/>
 Este projeto requer o Python 3.10.11, para isso basta usar: 
 ```
 curl -o python-installer.exe https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe
@@ -90,6 +91,16 @@ Verifique se as seguintes bibliotecas estão presentes, com as versões indicada
 > <br/>PyDirectInput     1.0.4
 > <br/>scipy             1.12.0
 
+
+<br/>
+
+<hr>
+
+<br/>
+
+<p align="center">
+<img src="https://drive.google.com/file/d/1DRG4yV_zgXRhzzTrgHbjj-3CS_crWpn8/view" width="150"> 
+</p>
 
 <br/>
 
