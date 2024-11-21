@@ -22,12 +22,14 @@ Caso queira utilizar a aplicação diretamente pelos executáveis basta baixar n
 <br/>
 
 Após baixar, primeiro executar o arquivo `instalador.exe`, ele abrirá um terminal em que de forma automática fará a instalação de todas as bibliotecas e do próprio Python utilizado no protótipo:
-![image](https://github.com/user-attachments/assets/6728521d-6f9e-4c32-91ac-6a8cdceffc66)
+
+<img src="https://github.com/user-attachments/assets/6728521d-6f9e-4c32-91ac-6a8cdceffc66" width="750"> 
 
 <br/>
 
 Finalizando com sucesso o instalador, agora o arquivo `ZenzelePlay.exe` poderá ser executado, ele também abrirá um terminal para executar o painel, caso feche o terminal a aplicação será encerrada:
-![image](https://github.com/user-attachments/assets/d3ca518f-92e2-45ba-9fed-ba5a88394f04)
+
+<img src="https://github.com/user-attachments/assets/d3ca518f-92e2-45ba-9fed-ba5a88394f04" width="750"> 
 
 
 <br/>
@@ -43,7 +45,7 @@ Três botões principais:
 * Calibragem: Ajusta os parâmetros do reconhecimento facial, como piscadas, para personalizar a experiência.
 * Adicionar Caminho do Jogo: Abre uma janela para selecionar o executável do jogo, salvando o caminho para execuções futuras.
 
-<img src="https://github.com/user-attachments/assets/52dded13-bec2-456b-8a8f-f6c8b99a2e15" width="450"> 
+<img src="https://github.com/user-attachments/assets/52dded13-bec2-456b-8a8f-f6c8b99a2e15" width="750"> 
 
 <br/>
 
