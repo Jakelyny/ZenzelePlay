@@ -1,12 +1,12 @@
 # ZenzeléPlay
 
-A aplicação consiste no desenvolvimento de um protótipo que utiliza inteligência artificial para tornar o jogo **Minecraft** mais acessível por meio de um **Controle Facial e Sonoro**. O objetivo é permitir que usuários com limitações de mobilidade ou dificuldade no uso de controles convencionais possam interagir com o jogo utilizando expressões faciais, piscadas e comandos de voz.
+A aplicação consiste no desenvolvimento de um protótipo que utiliza inteligência artificial para tornar o jogo `**Minecraft**` mais acessível por meio de um `**Controle Facial e Sonoro**`. O objetivo é permitir que usuários com limitações de mobilidade ou dificuldade no uso de controles convencionais possam interagir com o jogo utilizando expressões faciais, piscadas e comandos de voz.
 
 O protótipo busca avaliar a eficácia, precisão e usabilidade do sistema, coletando feedback dos participantes sobre sua experiência, os desafios encontrados e sugestões de melhorias para tornar a aplicação mais inclusiva e funcional. O teste também explora a adaptação dos jogadores ao controle alternativo, bem como o potencial do sistema para uso regular em ambientes de entretenimento e acessibilidade.
 
-**ZenzeléPlay**, no contexto do protótipo carrega o conceito de **autonomia**, especialmente alinhado à ideia de inclusão e acessibilidade. O termo evoca uma sensação de **autossuficiência** e **controle individual**, que é a motivação em permitir que jogadores com limitações de mobilidade tenham total controle sobre o jogo usando apenas comandos faciais e sonoros.
+`**ZenzeléPlay**`, no contexto do protótipo carrega o conceito de `**autonomia**`, especialmente alinhado à ideia de inclusão e acessibilidade. O termo evoca uma sensação de `**autossuficiência**` e `**controle individual**`, que é a motivação em permitir que jogadores com limitações de mobilidade tenham total controle sobre o jogo usando apenas comandos faciais e sonoros.
 
-**Zenzelé** é uma palavra com origem na língua Zulu, uma das principais línguas bantu da África do Sul que significa literalmente **"faça você mesmo"**. Em muitos contextos africanos, especialmente na filosofia Ubuntu que se centraliza na comunidade e **humanidade compartilhada**, o termo pode simbolizar a **capacidade de agir de forma independente enquanto contribui para o bem coletivo**.
+`**Zenzelé**` é uma palavra com origem na língua Zulu, uma das principais línguas bantu da África do Sul que significa literalmente `**"faça você mesmo"**`. Em muitos contextos africanos, especialmente na filosofia Ubuntu que se centraliza na comunidade e `**humanidade compartilhada**`, o termo pode simbolizar a `**capacidade de agir de forma independente enquanto contribui para o bem coletivo**`.
 
 <br/>
 
@@ -47,11 +47,11 @@ Verifique se as seguintes bibliotecas estão presentes, com as versões indicada
 > <br/>keyboard          0.13.5
 > <br/>mediapipe         0.10.11
 > <br/>numpy             1.26.4
-> opencv-python     4.9.0.80
-> pillow            10.3.0
-> PyAutoGUI         0.9.54
-> PyDirectInput     1.0.4
-> scipy             1.12.0
+> <br/>opencv-python     4.9.0.80
+> <br/>pillow            10.3.0
+> <br/>PyAutoGUI         0.9.54
+> <br/>PyDirectInput     1.0.4
+> <br/>scipy             1.12.0
 
 
 <br/>
