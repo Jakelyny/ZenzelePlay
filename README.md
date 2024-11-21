@@ -43,7 +43,7 @@ Três botões principais:
 * Calibragem: Ajusta os parâmetros do reconhecimento facial, como piscadas, para personalizar a experiência.
 * Adicionar Caminho do Jogo: Abre uma janela para selecionar o executável do jogo, salvando o caminho para execuções futuras.
 
-![image](https://github.com/user-attachments/assets/52dded13-bec2-456b-8a8f-f6c8b99a2e15)
+<img src="https://github.com/user-attachments/assets/52dded13-bec2-456b-8a8f-f6c8b99a2e15" width="450"> 
 
 <br/>
 
