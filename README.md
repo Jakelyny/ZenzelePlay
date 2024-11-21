@@ -44,9 +44,9 @@ Verifique se as seguintes bibliotecas estão presentes, com as versões indicada
 
 
 > SpeechRecognition 3.10.3
-> keyboard          0.13.5
-> mediapipe         0.10.11
-> numpy             1.26.4
+> <br/>keyboard          0.13.5
+> <br/>mediapipe         0.10.11
+> <br/>numpy             1.26.4
 > opencv-python     4.9.0.80
 > pillow            10.3.0
 > PyAutoGUI         0.9.54
