@@ -16,9 +16,13 @@ O protótipo busca avaliar a eficácia, precisão e usabilidade do sistema, cole
 
 Caso queira utilizar a aplicação diretamente pelos executáveis basta baixar no link abaixo:
 > https://drive.google.com/file/d/1s-gpFxCTtojpCB1w6ZypmbgPM9mJnV2O/view?usp=sharing
+> 
+<br/>
 
 Após baixar, primeiro executar o arquivo `instalador.exe`, ele abrirá um terminal em que de forma automática fará a instalação de todas as bibliotecas e do próprio Pyhton utilizado no protótipo:
 ![image](https://github.com/user-attachments/assets/6728521d-6f9e-4c32-91ac-6a8cdceffc66)
+
+<br/>
 
 Finalizando com sucesso o instalador, agora o arquivo `ZenzelePlay.exe` poderá ser executado, ele também abrirá um terminal para executar o painel, caso feche o terminal a aplicação será encerrada:
 ![image](https://github.com/user-attachments/assets/d3ca518f-92e2-45ba-9fed-ba5a88394f04)
