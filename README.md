@@ -21,7 +21,7 @@ Caso queira utilizar a aplicação diretamente pelos executáveis basta baixar n
 > 
 <br/>
 
-Após baixar, primeiro executar o arquivo `instalador.exe`, ele abrirá um terminal em que de forma automática fará a instalação de todas as bibliotecas e do próprio Pyhton utilizado no protótipo:
+Após baixar, primeiro executar o arquivo `instalador.exe`, ele abrirá um terminal em que de forma automática fará a instalação de todas as bibliotecas e do próprio Python utilizado no protótipo:
 ![image](https://github.com/user-attachments/assets/6728521d-6f9e-4c32-91ac-6a8cdceffc66)
 
 <br/>
