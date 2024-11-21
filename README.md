@@ -50,8 +50,10 @@ Três botões principais:
 <br/>
 
 # Caso queira manipular diretamente pelos diretórios
+
  <br/>
  <br/>
+ 
 Este projeto requer o Python 3.10.11, para isso basta usar: 
 ```
 curl -o python-installer.exe https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe
