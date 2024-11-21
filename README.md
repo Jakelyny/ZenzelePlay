@@ -14,6 +14,8 @@ O protótipo busca avaliar a eficácia, precisão e usabilidade do sistema, cole
 
 <br/>
 
+## Instalação Simplificada: Usando os Executáveis
+
 Caso queira utilizar a aplicação diretamente pelos executáveis basta baixar no link abaixo:
 > https://drive.google.com/file/d/1s-gpFxCTtojpCB1w6ZypmbgPM9mJnV2O/view?usp=sharing
 > 
@@ -34,6 +36,8 @@ Finalizando com sucesso o instalador, agora o arquivo `ZenzelePlay.exe` poderá 
 
 <br/>
 
+## Sobre a Interface
+
 A interface do ZenzelePlay foi desenvolvida com a biblioteca Tkinter para facilitar o controle do sistema de reconhecimento facial no contexto de jogos. A área de visualização da câmera permite ao usuário monitorar o enquadramento e o funcionamento da detecção facial.
 
 Três botões principais:
@@ -49,7 +53,7 @@ Três botões principais:
 
 <br/>
 
-# Caso queira manipular diretamente pelos diretórios
+## Configuração Manual: Usando Diretórios
 
  <br/>
  <br/>
