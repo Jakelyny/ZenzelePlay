@@ -1,6 +1,7 @@
 # ZenzeléPlay
 
-<br/>
+ <br/>
+ <br/>
 
 A aplicação consiste no desenvolvimento de um protótipo que utiliza inteligência artificial para tornar o jogo `Minecraft` mais acessível por meio de um `Controle Facial e Sonoro`. O objetivo é permitir que usuários com limitações de mobilidade ou dificuldade no uso de controles convencionais possam interagir com o jogo utilizando expressões faciais, piscadas e comandos de voz.
 
@@ -15,6 +16,9 @@ O protótipo busca avaliar a eficácia, precisão e usabilidade do sistema, cole
 <br/>
 
 ## Instalação Simplificada: Usando os Executáveis
+
+ <br/>
+ <br/>
 
 Caso queira utilizar a aplicação diretamente pelos executáveis basta baixar no link abaixo:
 > https://drive.google.com/file/d/1s-gpFxCTtojpCB1w6ZypmbgPM9mJnV2O/view?usp=sharing
@@ -38,12 +42,15 @@ Finalizando com sucesso o instalador, agora o arquivo `ZenzelePlay.exe` poderá 
 
 ## Sobre a Interface
 
+ <br/>
+ <br/>
+ 
 A interface do ZenzelePlay foi desenvolvida com a biblioteca Tkinter para facilitar o controle do sistema de reconhecimento facial no contexto de jogos. A área de visualização da câmera permite ao usuário monitorar o enquadramento e o funcionamento da detecção facial.
 
 Três botões principais:
-* Jogar: Inicia o jogo configurado e ativa os controles por movimentos faciais e comandos de voz.
-* Calibragem: Ajusta os parâmetros do reconhecimento facial, como piscadas, para personalizar a experiência.
-* Adicionar Caminho do Jogo: Abre uma janela para selecionar o executável do jogo, salvando o caminho para execuções futuras.
+* `Jogar:` Inicia o jogo configurado e ativa os controles por movimentos faciais e comandos de voz.
+* `Calibragem:` Ajusta os parâmetros do reconhecimento facial, como piscadas, para personalizar a experiência.
+* `Adicionar Caminho do Jogo:` Abre uma janela para selecionar o executável do jogo, salvando o caminho para execuções futuras.
 
 <img src="https://github.com/user-attachments/assets/52dded13-bec2-456b-8a8f-f6c8b99a2e15" width="750"> 
 
