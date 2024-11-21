@@ -99,7 +99,7 @@ Verifique se as seguintes bibliotecas estão presentes, com as versões indicada
 <br/>
 
 <p align="center">
-<img src="https://drive.google.com/file/d/1DRG4yV_zgXRhzzTrgHbjj-3CS_crWpn8/view" width="150"> 
+<img src="https://github.com/Jakelyny/ZenzelePlay/blob/main/zenzelePlay-code/ZenzelePlay.ico" width="150"> 
 </p>
 
 <br/>
