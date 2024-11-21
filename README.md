@@ -1,5 +1,5 @@
 # ZenzeléPlay
-
+<br/>
 A aplicação consiste no desenvolvimento de um protótipo que utiliza inteligência artificial para tornar o jogo `Minecraft` mais acessível por meio de um `Controle Facial e Sonoro`. O objetivo é permitir que usuários com limitações de mobilidade ou dificuldade no uso de controles convencionais possam interagir com o jogo utilizando expressões faciais, piscadas e comandos de voz.
 
 O protótipo busca avaliar a eficácia, precisão e usabilidade do sistema, coletando feedback dos participantes sobre sua experiência, os desafios encontrados e sugestões de melhorias para tornar a aplicação mais inclusiva e funcional. O teste também explora a adaptação dos jogadores ao controle alternativo, bem como o potencial do sistema para uso regular em ambientes de entretenimento e acessibilidade.
@@ -9,9 +9,7 @@ O protótipo busca avaliar a eficácia, precisão e usabilidade do sistema, cole
 `Zenzelé` é uma palavra com origem na língua Zulu, uma das principais línguas bantu da África do Sul que significa literalmente `"faça você mesmo"`. Em muitos contextos africanos, especialmente na filosofia Ubuntu que se centraliza na comunidade e `humanidade compartilhada`, o termo pode simbolizar a `capacidade de agir de forma independente enquanto contribui para o bem coletivo`.
 
 <br/>
-
 <hr>
-
 <br/>
 
 ## Instalação Simplificada: Usando os Executáveis
@@ -31,9 +29,7 @@ Finalizando com sucesso o instalador, agora o arquivo `ZenzelePlay.exe` poderá 
 
 
 <br/>
-
 <hr>
-
 <br/>
 
 ## Sobre a Interface
@@ -99,11 +95,20 @@ Verifique se as seguintes bibliotecas estão presentes, com as versões indicada
 
 
 <br/>
-
 <hr>
-
 <br/>
 
 <p align="center">
 <img src="https://github.com/Jakelyny/ZenzelePlay/blob/main/zenzelePlay-code/ZenzelePlay.ico" width="120"> 
 </p>
+
+<br/>
+<hr>
+<br/>
+
+
+>Trabalho de Conclusão de Curso (TCC) apresentado ao Curso de Bacharelado em Ciência da Com-putação do Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense, Campus Passo Fundo, como requisito parcial para a obtenção do título de Bacharel em Ciência da Computação, na cidade de Passo Fundo, em 2024.
+> <br/>
+> <br/>†Autor: Jakelyny Sousa de Araújo
+> <br/>‡Orientador do trabalho: Prof. Dr. Roberto Wiest
+> <br/>§Co-orientador do trabalho: Prof. Me. José Antônio Oliveira de Figueiredo
