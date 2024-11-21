@@ -99,11 +99,5 @@ Verifique se as seguintes bibliotecas estão presentes, com as versões indicada
 <br/>
 
 <p align="center">
-<img src="https://github.com/Jakelyny/ZenzelePlay/blob/main/zenzelePlay-code/ZenzelePlay.ico" width="150"> 
+<img src="https://github.com/Jakelyny/ZenzelePlay/blob/main/zenzelePlay-code/ZenzelePlay.ico" width="120"> 
 </p>
-
-<br/>
-
-<hr>
-
-<br/>
