@@ -60,7 +60,7 @@ Três botões principais:
 <hr>
 <br/>
 
-## <span color="red"> Configuração obrigatória </span>
+## <span style="color:red;">Configuração obrigatória</span>
 
  <br/>
  <br/>
