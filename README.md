@@ -65,7 +65,7 @@ Três botões principais:
  <br/>
  <br/>
 
- Será necessário os ajustes abaixo no jogo Minecraft, devido a uma trava de periféricos na configuração defalt do jogo, realizando a configuração abaixo será possível utilizar a aplicação normalmente no jogo.
+Será necessário realizar os ajustes descritos abaixo no jogo Minecraft, pois a configuração padrão permite apenas o uso de periféricos, porém, desativando essa configuração é possível utilizar o protótipo normalmente no jogo.
 
 * Menu do jogo
 <img src="https://github.com/user-attachments/assets/e4a84eb8-4ad3-4db3-b573-ece67aae706b" width="750"> 
