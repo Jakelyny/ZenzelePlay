@@ -60,12 +60,14 @@ Três botões principais:
 <hr>
 <br/>
 
-## <span style="color:red;">Configuração obrigatória</span>
+## Configuração obrigatória
 
  <br/>
  <br/>
 
-* Menu do jogo:
+ Será necessário os ajustes abaixo no jogo Minecraft, devido a uma trava de periféricos na configuração defalt do jogo, realizando a configuração abaixo será possível utilizar a aplicação normalmente no jogo.
+
+* Menu do jogo
 <img src="https://github.com/user-attachments/assets/e4a84eb8-4ad3-4db3-b573-ece67aae706b" width="750"> 
 
 * Ajustes
