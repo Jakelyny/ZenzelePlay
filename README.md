@@ -57,9 +57,25 @@ Três botões principais:
 <img src="https://github.com/user-attachments/assets/52dded13-bec2-456b-8a8f-f6c8b99a2e15" width="750"> 
 
 <br/>
-
 <hr>
+<br/>
 
+## <span color="red"> Configuração obrigatória </span>
+
+ <br/>
+ <br/>
+
+* Menu do jogo:
+<img src="https://github.com/user-attachments/assets/e4a84eb8-4ad3-4db3-b573-ece67aae706b" width="750"> 
+
+* Ajustes
+<img src="https://github.com/user-attachments/assets/85566654-4f90-456f-beef-ca60bb6c2438" width="750">
+
+* Controles
+<img src="https://github.com/user-attachments/assets/e5c294ff-bda1-4c89-b4f7-d7b911d8be8f" width="750">
+
+<br/>
+<hr>
 <br/>
 
 ## Configuração Manual: Usando Diretórios
