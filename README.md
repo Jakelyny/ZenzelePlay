@@ -18,34 +18,34 @@ O protótipo busca avaliar a eficácia, precisão e usabilidade do sistema, cole
 ## Comandos
 
 VOZ
-* <br/>Fica pulando: Espaço mantido
-Fica agachado: Shift mantido
-Agachar: Shift
-Pulo: Espaço
-Correr: W + Ctrl 
-Andar frente: W mantido
-Andar atrás: S mantido
-Parou: Encerra andar e correr
-Número 1, número 2… : Muda Hotbar
-Menu: E
-Lixo: Q
-Sair: Esc
-acabou a play: Encerra`
+* Fica pulando: Espaço mantido
+* Fica agachado: Shift mantido
+* Agachar: Shift
+* Pulo: Espaço
+* Correr: W + Ctrl 
+* Andar frente: W mantido
+* Andar atrás: S mantido
+* Parou: Encerra andar e correr
+* Número 1, número 2… : Muda Hotbar
+* Menu: E
+* Lixo: Q
+* Sair: Esc
+* acabou a play: Encerra
 
 <br/>
 
 LINHAS
 
-`Linha superior: W
-Linha inferior: S
-Linha esquerda: A
-Linha direita: D`
+* Linha superior: W
+* Linha inferior: S
+* Linha esquerda: A
+* Linha direita: D
 
 <br/>
 
 CLICK
-`Olho esquerdo: clique esquerdo mouse
-Olho direito: clique direito mouse`
+* Olho esquerdo: clique esquerdo mouse
+* Olho direito: clique direito mouse
 
 <br/>
 <hr>
