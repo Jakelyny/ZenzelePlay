@@ -18,7 +18,7 @@ O protótipo busca avaliar a eficácia, precisão e usabilidade do sistema, cole
 ## Comandos
 
 VOZ
-`Fica pulando: Espaço mantido
+* <br/>Fica pulando: Espaço mantido
 Fica agachado: Shift mantido
 Agachar: Shift
 Pulo: Espaço
