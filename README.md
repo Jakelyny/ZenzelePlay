@@ -68,13 +68,16 @@ Três botões principais:
 Será necessário realizar os ajustes descritos abaixo no jogo Minecraft, pois a configuração padrão permite apenas o uso de periféricos, porém, desativando essa configuração é possível utilizar o protótipo normalmente no jogo.
 
 * Menu do jogo
-<img src="https://github.com/user-attachments/assets/e4a84eb8-4ad3-4db3-b573-ece67aae706b" width="750"> 
+<img src="https://github.com/user-attachments/assets/be63a7d6-1462-4be2-835a-20fe4cfab880" width="750"> 
 
 * Ajustes
-<img src="https://github.com/user-attachments/assets/85566654-4f90-456f-beef-ca60bb6c2438" width="750">
+<img src="https://github.com/user-attachments/assets/00c92c0a-2ea9-4a32-8cb8-2082d5c397e4" width="750">
 
 * Controles
-<img src="https://github.com/user-attachments/assets/e5c294ff-bda1-4c89-b4f7-d7b911d8be8f" width="750">
+<img src="https://github.com/user-attachments/assets/c0dc899a-c618-49ed-8afe-f21f549ab34d" width="750">
+
+* Ajustes do mouse
+<img src="https://github.com/user-attachments/assets/275d6092-6ad1-4735-abb5-3fda8817c334" width="750">
 
 <br/>
 <hr>
